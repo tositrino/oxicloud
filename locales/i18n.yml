@@ -1,0 +1,66 @@
+_version: 2
+greeting:
+  en: i18n test application
+  en-US: i18n test application
+  de-DE: i18n ausprobieranwendung
+  de-CH: i18n ausprobieraawändig
+available_locale:
+  en: available locales
+  en-US: available locales
+  de-DE: verfügbare lokalisierungen
+  de-CH: verfügbari lokalisiererli
+current_locale:
+  en: current locale
+  en-US: current locale
+  de-DE: aktuelle lokalisierung
+  de-CH: aktuelli lokalisiererli
+set_locale:
+  en: set locale from %{str1} to %{str2}
+  en-US: set locale from %{str1} to %{str2}
+  de-DE: setze lokalisierung von %{str1} zu %{str2}
+  de-CH: setze lokalisiererli vo %{str1} zu %{str2}
+restore_locale:
+  en: restore locale from %{str1} to %{str2}
+  en-US: restore locale from %{str1} to %{str2}
+  de-DE: stelle lokalisierung wieder her von %{str1} zu %{str2}
+  de-CH: stell lokalisiererli wieder her vo %{str1} zu %{str2}
+locale_already_set:
+  en: locale already set to %{str1}
+  en-US: locale already set to %{str1}
+  de-DE: lokalisierung bereits gesetzt auf %{str1}
+  de-CH: lokalisiererli bereits gsetzt uf %{str1}
+flush_failed:
+  en: Could not flush stdout
+  en-US: Could not flush stdout
+  de-DE: Konnte stdout nicht leeren
+  de-CH: Chonnte stdout nöd leere
+start_time:
+  en: start time
+  en-US: start time
+  de-DE: startzeit
+  de-CH: startzeitli
+end_time:
+  en: end time
+  en-US: end time
+  de-DE: endzeit
+  de-CH: endzeitli
+duration:
+  en: duration
+  en-US: duration
+  de-DE: dauer
+  de-CH: dauerli
+runtime:
+  en: run time
+  en-US: run time
+  de-DE: laufzeit
+  de-CH: laufzeitli
+finished_after:
+  en: finished after
+  en-US: finished after
+  de-DE: fertig nach
+  de-CH: fertig nach
+sleep:
+  en: duration
+  en-US: duration
+  de-DE: dauer
+  de-CH: dauerli

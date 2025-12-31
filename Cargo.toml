@@ -1,50 +1,52 @@
 [package]
 name = "oxicloud"
-version = "0.1.0"
-edition = "2021"
+version = "0.2.0"
+edition = "2024"
 
 
 [dependencies]
-axum = { version = "0.8.3", features = ["multipart", "http1", "tokio", "macros"] }
-tokio = { version = "1.44.2", features = ["full"] }
-tokio-util = { version = "0.7.14", features = ["io", "codec"] }
-tokio-stream = { version = "0.1.17", features = ["fs"] }
-bytes = "1.10.1"
-tempfile = "3.19.1"
-tower = "0.5.2"
-tower-http = { version = "0.6.2", features = ["fs", "compression-gzip", "trace", "cors", "add-extension", "request-id"] }
-flate2 = "1.1.1"
-zip = "2.6.1"
-tracing = "0.1.41"
-tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
-chrono = { version = "0.4.40", features = ["serde"] }
-http-body = "1.0.1"
-serde = { version = "1.0.219", features = ["derive"] }
-serde_json = "1.0.140"
-futures = "0.3.31"
-async-stream = "0.3.6"
-mime_guess = "2.0.5"
-uuid = { version = "1.16.0", features = ["v4", "serde"] }
-async-trait = "0.1.88"
-thiserror = "2.0.12"
-reqwest = { version = "0.12.15", features = ["json", "multipart"] }
-mockall = { version = "0.13.1", optional = true }
-rand = "0.9.0"
-pin-project-lite = "0.2.16"
-sqlx = { version = "0.8.3", features = ["postgres", "runtime-tokio", "tls-rustls", "chrono", "uuid", "json"] }
-anyhow = "1.0.97"
-jsonwebtoken = "9.3.1"
-argon2 = "0.5.3"
-rand_core = { version = "0.6.4", features = ["std"] }
-time = "0.3.41"
-axum-server = "0.7.2"
-hyper = { version = "1.6.0", features = ["full"] }
-url = "2.5.4"
-quick-xml = "0.37.4"
-http-body-util = "0.1.3"
-openssl = { version = "0.10.72", features = ["vendored"] }
-icalendar = "0.16.13"
-dotenv = "0.15.0"
+lzma-rust2 = { git = "https://github.com/tositrino/lzma-rust2.git" }
+zip =  { git = "https://github.com/tositrino/zip2.git" }
+axum = { version = "*", features = ["multipart", "http1", "tokio", "macros"] }
+tokio = { version = "*", features = ["full"] }
+tokio-util = { version = "*", features = ["io", "codec"] }
+tokio-stream = { version = "*", features = ["fs"] }
+bytes = "*"
+tempfile = "*"
+tower = "*"
+tower-http = { version = "*", features = ["fs", "compression-gzip", "trace", "cors", "add-extension", "request-id"] }
+flate2 = "*"
+tracing = "*"
+tracing-subscriber = { version = "*", features = ["env-filter"] }
+chrono = { version = "*", features = ["serde"] }
+http-body = "*"
+serde = { version = "*", features = ["derive"] }
+serde_json = "*"
+futures = "*"
+async-stream = "*"
+mime_guess = "*"
+uuid = { version = "*", features = ["v4", "serde"] }
+async-trait = "*"
+thiserror = "*"
+reqwest = { version = "*", features = ["json", "multipart"] }
+mockall = { version ="*", optional = true }
+rand = "*"
+pin-project-lite = "*"
+sqlx = { version = "*", features = ["postgres", "runtime-tokio", "tls-rustls", "chrono", "uuid", "json"] }
+anyhow = "*"
+jsonwebtoken = "*"
+argon2 = "*"
+rand_core = { version = "*", features = ["std"] }
+time = "*"
+axum-server = "*"
+hyper = { version = "*", features = ["full"] }
+url = "*"
+quick-xml = "*"
+http-body-util = "*"
+openssl = { version = "*", features = ["vendored"] }
+icalendar = "*"
+dotenv = "*"
+rust-i18n = "*"
 
 [features]
 default = []
